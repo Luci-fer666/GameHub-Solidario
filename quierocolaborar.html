@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <title>GameHub Solidario</title>
+        <link rel="stylesheet" href="./css/styles.css">
+        <script src="./js/participacion.js"></script>
+    </head>
+    <body>
+        <header id="Inicio">
+            <h1>GameHub Solidario</h1>
+            <nav id="header">
+                <a href="./index.html">Inicio</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h2>Gracias por querer participar!</h2>
+                <br>
+                <div class="foto_gamehub">
+                    <img src="./multimedia/gamehub_solidario.jpg" alt="Equipo de GameHub" class="imagen_gamehub">
+                </div>
+                <br>
+                <p>Desde <b>el equipo de GameHub Solidario, te agradecemos el interés en participar.</b>
+        Tu colaboración es fundamental para seguir impulsando actividades, <b>apoyando a nuevas comunidades</b>
+        y <b>haciendo crecer este proyecto</b> que construimos entre todos. <b>¡Gracias por sumarte!</b></p>
+                <br>
+            </section>
+
+            <section>
+                <div id="colaboracion">
+                    <form id="tipo_de_formulario">
+                        <h2>Tipo de colaboracion:</h2>
+                        <div>
+                            <label for="dinero">Dinero</label>
+                            <input id="dinero" type="radio" name="colaboracion" value="Dinero">
+                            <label for="trabajo">Trabajo</label>
+                            <input id="trabajo" type="radio" name="colaboracion" value="Trabajo">
+                            <label for="difusion">Difusion</label>
+                            <input id="difusion" type="radio" name="colaboracion" value="Difusion">
+                        </div>
+                        <button type="submit" class="boton_estilizado">Cargar</button>
+                    </form>
+                </div>
+                <br>
+                <div id="formulario_colaboracion">
+
+                </div>
+            </section>
+
+
+            <div id="boton_volverinicio">
+                <a href="#Inicio">
+                    <img src="./multimedia/subir.png" alt="Volver a subir" class="boton_subir">
+                </a>
+            </div>
+
+        </main>
+        <footer>
+            <div class="footer_colum">
+                <h4>Contactanos</h4>
+                <nav>
+                    <ul>
+                        <li><a href="./index.html">Torneos</a></li>
+                        <li><a href="./index.html">Ranking</a></li>
+                        <li><a href="./index.html">Testimonios</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer_colum">
+                <h4>GameHub Solidario</h4>
+                <h5>©Luciano Illuminati</h5>
+            </div>
+            <div class="footer_colum">
+                <h4>Sponsors</h4>
+                <nav>
+                    <ul>
+                        <li><a href="https://unahur.edu.ar">UNAHUR</a></li>
+                        <li><a href="https://pressover.news">PressOver</a></li>
+                        <li><a href="https://expoeva.com">Expo EVA</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <title>GameHub Solidario</title>
+        <link rel="stylesheet" href="./css/styles.css">
+        <script src="./js/login.js"></script>
+    </head>
+    <body>
+        <header id="Inicio">
+            <h1>GameHub Solidario</h1>
+            <nav id="header">
+                <a href="#Mision">Mision</a>
+                <a href="#Objetivos">Objetivos</a>
+                <a href="#Torneos">Torneos</a>
+                <a href="#Reglamentos">Reglamentos</a>
+                <a href="#Ranking">Ranking</a>
+                <a href="#Testimonios">Testimonios</a>
+                <a href="#Galeria">Galeria</a>
+            </nav>
+        </header>
+        <main>
+            <div id="admin_login">
+                <img src="./multimedia/tres_rayas.png" alt="Boton opciones" id="admin_login_buttom">
+                <aside id="costado">
+                    <h3>Login</h3>
+                    <img src="./multimedia/admin_user.svg" alt="usuario admin" height="30%" width="auto">
+                    <h4>Solo admins</h4>
+                    <form id="login">
+                        <label for="useradmin">Usuario</label>
+                        <input id="useradmin" type="text" placeholder="mari" required>
+                        <label for="emailadmin">Email</label>
+                        <input id="emailadmin" type="email" placeholder="mariadmin@unahur.com" required>
+                        <label for="passwordadmin">Contraseña</label>
+                        <input id="passwordadmin" type="password" placeholder="123" re>
+                        <div class="botones">
+                            <button type="submit" class="boton_estilizado">Login</button>
+                        </div>
+                    </form>
+                </aside>
+            </div>
+            <section>
+                <div class="portada">
+                    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+                        <ol class="carousel-indicators">
+                            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#myCarousel" data-slide-to="1"></li>
+                            <li data-target="#myCarousel" data-slide-to="2"></li>
+                            <li data-target="#myCarousel" data-slide-to="3"></li>
+                            <li data-target="#myCarousel" data-slide-to="4"></li>
+                            <li data-target="#myCarousel" data-slide-to="5"></li>
+                        </ol>
+                        <div class="carousel-inner">
+
+                            <div class="item active">
+                                <img src="./multimedia/galeria/foto_torneo_galeria (11).png" alt="Portada" class="carousel_img">
+                            </div>
+
+                            <div class="item">
+                                <img src="./multimedia/galeria/foto_torneo_galeria-_1_.jpg" alt="Portada" class="carousel_img">
+                            </div>
+
+                            <div class="item">
+                                <img src="./multimedia/torneos_activos/torneo_valorant.png" alt="Portada" class="carousel_img">
+                            </div>
+
+                            <div class="item">
+                                <img src="./multimedia/torneos_activos/torneo_kof.jpg" alt="Portada" class="carousel_img">
+                            </div>
+
+                            <div class="item">
+                                <img src="./multimedia/galeria/foto_torneo_galeria (8).jpg" alt="Portada" class="carousel_img">
+                            </div>
+
+                            <div class="item">
+                                <img src="./multimedia/torneos_activos/torneo_lol.jpg" alt="Portada" class="carousel_img">
+                            </div>
+                        </div>
+
+                        <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+                            <span class="glyphicon glyphicon-chevron-left"></span>
+                            <span class="sr-only">Previous</span>
+                        </a>
+                        <a class="right carousel-control" href="#myCarousel" data-slide="next">
+                            <span class="glyphicon glyphicon-chevron-right"></span>
+                            <span class="sr-only">Next</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="Mision">
+                <h2>Misión</h2>
+                <h3>Nuestra Mision</h3>
+                <p>En <b>GameHub Solidario</b> creemos que los <b>videojuegos</b> pueden ser mucho más que entretenimiento: son una herramienta poderosa para <b>unir personas</b>, generar comunidad y transformar realidades.</p>
+                <p>Nuestra misión es conectar la pasión gamer con la <b>solidaridad</b>, creando espacios seguros, inclusivos y colaborativos donde cada <b>torneo, evento o partida</b> se convierta en una oportunidad concreta para <b>ayudar a quienes más lo necesitan.</b></p>
+                <br>
+                <div class="foto_gamehub">
+                    <img src="./multimedia/gamehub_solidario.jpg" alt="Equipo de GameHub" class="imagen_gamehub">
+                </div>
+                <br>
+                <p>Trabajamos para construir <b>una cultura gamer positiva</b>, libre de toxicidad, que promueva valores como el compañerismo, la empatía y el respeto. Queremos demostrar que <b>el gaming puede tener un impacto social directo</b>, impulsando donaciones, apoyando comedores y ONG locales, y motivando a jóvenes y familias a involucrarse activamente en acciones comunitarias.</p>
+                <p><b>GameHub Solidario</b> existe para unir el juego con la solidaridad, hacer crecer el sentido de comunidad y demostrar que cuando jugamos juntxs, también podemos cambiar vidas.</p>
+                <br>
+            </section>
+
+            <section id="Objetivos">
+                <h2>Objetivos</h2>
+                <h3>Gaming</h3>
+                <p>En el área gaming, GameHub Solidario busca crear torneos accesibles y atractivos para jugadores de todos los niveles, fomentando el juego limpio, el respeto y la comunicación positiva dentro de la comunidad. Se trabaja para construir un espacio gamer diverso y activo, con propuestas que incluyan modalidades individuales, por equipos y desafíos creativos, siempre promoviendo habilidades como la estrategia, el liderazgo y el trabajo colaborativo. Además, se procura mantener un sistema transparente de reglas, ranking y calendario para asegurar una experiencia competitiva ordenada, profesional y motivadora.</p>
+                <div class="foto_gamehub">
+                    <img src="./multimedia/torneo_gamehub.jpg" alt="Torneo GameHub" class="imagen_gamehub">
+                </div>
+                <h3>Impacto Social</h3>
+                <p>En términos de impacto social, la iniciativa apunta a recaudar donaciones destinadas a comedores, merenderos y organizaciones locales, generando acciones solidarias concretas a través de cada evento. Se busca visibilizar las necesidades de la comunidad y fortalecer la participación voluntaria, invitando a jugadores, espectadores y colaboradores a sumarse como parte activa del apoyo social. Asimismo, GameHub Solidario trabaja en la creación de alianzas con instituciones y ONG para ampliar el alcance de sus campañas, promoviendo valores de empatía, compromiso y responsabilidad social dentro del entorno gamer.</p>
+                <br>
+                <div class="foto_gamehub">
+                    <img src="./multimedia/comedor.jpeg" alt="Comedor GameHub" class="imagen_gamehub">
+                </div>
+                <br>
+            </section>
+
+            <section id="Torneos">
+                <h2>Torneos en Curso</h2>
+                <div id="lista_torneos">
+
+                    <div>
+                        <h3>Campeonato Departamental League of Legends</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen">
+                                <img src="./multimedia/torneos_activos/torneo_lol.png" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Torneo digital comunitario organizado por la Gobernación del Tolima. 
+                                Participación mediante código QR y formulario oficial.</p>
+
+                                <h5>Fecha</h5>
+                                <p>28 al 30 de septiembre de 2021</p>
+
+                                <h5>Precio</h5>
+                                <p>Gratuito</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>Victus Road to Comic Con Costa Rica - League of Legends</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen">
+                                <img src="./multimedia/torneos_activos/torneo_lol.jpg" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Torneo clasificatorio oficial rumbo a Comic Con Costa Rica. Modalidad de equipos 2v2.</p>
+
+                                <h5>Fecha</h5>
+                                <p>22 de abril</p>
+
+                                <h5>Precio</h5>
+                                <p>No especificado (posiblemente gratuito)</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>Torneo Minecraft en PC</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen"> 
+                                <img src="./multimedia/torneos_activos/torneo_minecraft.png" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Actividad gratuita con dos categorías: niños/as de 8 a 12 años y jóvenes de 13 años en adelante.</p>
+
+                                <h5>Precio</h5>
+                                <p>Gratuito</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>Predator League LATAM 2022 - Valorant</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen">
+                                <img src="./multimedia/torneos_activos/torneo_valorant.png" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Torneo oficial de Valorant con inscripción abierta. Desafía los límites y compite por premios.</p>
+
+                                <h5>Premio</h5>
+                                <p>Prize Pool: $500 USD</p>
+
+                                <h5>Precio</h5>
+                                <p>No especificado</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>Champions of San Marcos - Free Fire</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen">
+                                <img src="./multimedia/torneos_activos/torneo_freefire.jpg" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Torneo Free Fire Season 2 en modalidad de escuadras. Inscripciones gratuitas.</p>
+
+                                <h5>Premio</h5>
+                                <p>Prize Pool: +S/. 600 en premios</p>
+
+                                <h5>Precio</h5>
+                                <p>Gratuito</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>RetroSTART - The King of Fighters</h3>
+                        <div class="torneo">
+                            <div class="torneo_imagen">
+                                <img src="./multimedia/torneos_activos/torneo_kof.jpg" alt="Portada del torneo" class="torneo_portada">
+                            </div>
+                            <div class="especificaciones">
+                                <h4>Descripción</h4>
+                                <p>Torneo de KOF Inscripciones gratuitas.</p>
+
+                                <h5>Premio</h5>
+                                <p>Xbox ONE</p>
+
+                                <h5>Precio</h5>
+                                <p>Pagando la entrada al evento</p>
+                            </div>
+                            <div class="boton_colaborar">
+                                <a href="./quierocolaborar.html">
+                                    <button class="quierocolaborar">Quiero colaborar</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="Reglamentos">
+                <h2>Reglamentos</h2>
+                <div class="four_column">
+                    <h3>Reglamento general</h3>
+                    <ul>
+                        <li>El <b>respeto</b> entre jugadores es <b>obligatorio.</b></li>
+                        <li>Toda <b>inscripción</b> debe incluir <b>la donación correspondiente.</b></li>
+                        <li>La <b>descalificación</b> aplica ante <b>conductas tóxicas, trampas o uso de hacks.</b></li>
+                        <li>El staff puede pedir <b>comprobante de donación</b> antes del torneo.</li>
+                        <li>La participación implica <b>aceptar reglas y decisiones</b> del equipo organizador.</li>
+                    </ul> 
+                    <br>
+                </div>
+
+                <div class="one_colum">
+                    <h4>EA FC / FIFA</h4>
+                    <ul> 
+                        <li>Partidos de 6 minutos por tiempo.</li>
+                        <li>Equipos libres.</li>
+                        <li>En caso de empate: alargue + penales.</li>
+                    </ul> 
+                </div>
+
+                <div class="one_colum">
+                    <h4>Valorant</h4>
+                    <ul> 
+                        <li>BO1 en fase de grupos, BO3 en semifinales y final.</li>
+                        <li>Map pool oficial.</li>
+                        <li>Cada equipo debe presentarse 15 min antes.</li>
+                    </ul> 
+                </div>
+
+                <div class="one_colum">
+                    <h4>LoL</h4>
+                    <ul> 
+                        <li>Selección estándar con draft competitivo.</li>
+                        <li>Servidor: LAS.</li>
+                        <li>Prohibido smurfing.</li>
+                    </ul> 
+                </div>
+
+                <div class="one_colum">
+                    <h4>Minecraft</h4>
+                    <ul> 
+                        <li>Tiempo límite de build: 1 hora.</li>
+                        <li>Se evalúa creatividad, técnica y coherencia temática.</li>
+                    </ul>   
+                </div>      
+            </section>
+                
+
+            <section id="Ranking">
+                <h2>Ranking</h2>
+                <div id="ranking">
+                    <img src="./multimedia/phoenix-valorant.png" alt="Phoenix" id="phoenix_valorant">
+                    <table>
+                        <tr>
+                            <th colspan="2">Rank</th>
+                            <th colspan="2">Team</th>
+                            <th>Total Points</th>
+                        </tr>
+                        <tr>
+                            <td>+2</td>
+                            <td>1</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoHawks.png" alt="Team logo" class="team_logo"></td>
+                            <td>Hawks</td>
+                            <td>32.158pts</td>                        
+                        </tr>
+                        <tr>
+                            <td>-3</td>
+                            <td>2</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoBlack.png" alt="Team logo" class="team_logo"></td>
+                            <td>Black Lions</td>
+                            <td>27.728pts</td>                        
+                        </tr>
+                        <tr>
+                            <td>+15</td>
+                            <td>3</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoMADLions.png" alt="Team logo" class="team_logo"></td>
+                            <td>MAD Lions</td>
+                            <td>25.009pts</td>                        
+                        </tr>
+                        <tr>
+                            <td>-8</td>
+                            <td>21</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoT1.png" alt="Team logo" class="team_logo"></td>
+                            <td>T1</td>
+                            <td>19.822pts</td>                        
+                        </tr>
+                        <tr>
+                            <td>-4</td>
+                            <td>23</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoShindeN.png" alt="Team logo" class="team_logo"></td>
+                            <td>ShindeN</td>
+                            <td>19.007pts</td>                        
+                        </tr>
+                        <tr>
+                            <td>-17</td>
+                            <td>32</td>
+                            <td><img src="./multimedia/teamlogo/TeamLogoWhite.png" alt="Team logo" class="team_logo"></td>
+                            <td>White Lions</td>
+                            <td>11.538pts</td>                        
+                        </tr>
+                    </table>
+                </div>
+                <br>
+            </section>
+                
+            <section id="Testimonios">
+                <h2>Testimonios de la Comunidad</h2>
+
+                <div class="testimonios">
+                    <img src="./multimedia/users/user (1).jpg" alt="Usuario" class="user">
+                    <blockquote class="blockquote">   
+                        <p>“Nunca pensé que jugar con mis amigos podía ayudar a tantas personas. 
+                            GameHub Solidario es de las mejores iniciativas que vi en el mundo gamer.”</p>
+                       <footer class="blockquote-footer">Lucas, participante de Valorant</footer>
+                    </blockquote>
+                </div> 
+
+
+                <div class="testimonios">
+                    <img src="./multimedia/users/user (2).jpg" alt="Usuario" class="user">
+                     <blockquote class="blockquote">    
+                        <p>“El ambiente es increíble. Todos colaboran y siempre hay buena vibra. 
+                            Saber que lo que hacemos llega a los comedores es súper motivador.”</p>
+                        <footer class="blockquote-footer">Sofía, staff voluntaria</footer>
+                    </blockquote>
+                </div> 
+
+
+                <div class="testimonios">
+                    <img src="./multimedia/users/user (3).jpg" alt="Usuario" class="user">
+                     <blockquote class="blockquote"> 
+                        <p>“Yo no juego, pero cada vez que veo un torneo dono algo. Me encanta saber que 
+                            la cultura gamer puede hacer cosas tan positivas.”</p>
+                        <footer class="blockquote-footer">Martín, donante</footer>
+                    </blockquote>
+                </div>   
+                
+                <div class="testimonios">
+                    <img src="./multimedia/users/user (4).png" alt="Usuario" class="user">
+                    <blockquote class="blockquote">
+                        <p>“Competir acá es distinto. Hay nivel, hay comunidad y encima estás ayudando 
+                            a gente que lo necesita.”</p>
+                        <footer class="blockquote-footer">Equipo NightFox Crew</footer>
+                    </blockquote>
+                </div>
+            </section>
+
+            <section id="Galeria">
+                <h2>Galería</h2>
+                <div class="galeria">
+                    <div class="grande_galeria">
+                        <video  controls width="100%">
+                            <source src="./multimedia/galeria/Retro Start 07_05_2023 - Gran Final Del Torneo UMK3 Sega Genesis - Kraz Vs Brian Adkins (7ma Pelea).mp4" type="video/mp4">
+                            <img src="./multimedia/galeria/foto_torneo_galeria (7).jpg" alt="Worlds 2019">
+                            Tu navegador no soporta el video
+                        </video>
+                    </div>
+                    <div class="mediano_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (1).jpg" alt="Imagen de galeria"> 
+                    </div>
+                    <div class="mediano_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (10).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (2).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (3).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (4).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (5).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="grande_galeria">
+                        <video  controls width="100%">
+                            <source src="./multimedia/galeria/El Campeonato Mundial que rompió récords _ Worlds 2019_ League of Legends.mp4" type="video/mp4">
+                            <img src="./multimedia/galeria/foto_torneo_galeria (7).jpg" alt="Worlds 2019">
+                            Tu navegador no soporta el video
+                        </video>
+                    </div>
+                    <div class="mediano_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (6).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="mediano_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (8).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (9).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria-_1_.jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (7).jpg" alt="Imagen de galeria">
+                    </div>
+                    <div class="pequeño_galeria">
+                        <img src="./multimedia/galeria/foto_torneo_galeria (11).png" alt="Imagen de galeria">
+                    </div>
+                </div>
+            </section>
+
+            <div id="boton_volverinicio">
+                <a href="#Inicio">
+                    <img src="./multimedia/subir.png" alt="Volver a subir" class="boton_subir">
+                </a>
+            </div>
+
+        </main>
+        <footer>
+            <div class="footer_colum">
+                <h4>Contactanos</h4>
+                <nav>
+                    <ul>
+                        <li><a href="#Torneos">Torneos</a></li>
+                        <li><a href="#Ranking">Ranking</a></li>
+                        <li><a href="#Testimonios">Testimonios</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer_colum">
+                <h4>GameHub Solidario</h4>
+                <h5>©Luciano Illuminati</h5>
+            </div>
+            <div class="footer_colum">
+                <h4>Sponsors</h4>
+                <nav>
+                    <ul>
+                        <li><a href="https://unahur.edu.ar">UNAHUR</a></li>
+                        <li><a href="https://pressover.news">PressOver</a></li>
+                        <li><a href="https://expoeva.com">Expo EVA</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+    </body>
+</html>
